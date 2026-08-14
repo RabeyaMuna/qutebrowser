@@ -96,7 +96,7 @@ def is_ignored_chromium_message(line):
         (\d+:\d+:)?  # Process/Thread ID
         \d{4}/[\d.]+:  # MMDD/Time
         (?P<loglevel>[A-Z]+):  # Log level
-        [^ :]+    # filename / line
+        [^ ]+     # filename / line (file.cc(123) or file.cc:123)
         \]
         \ (?P<message>.*)  # message
     """, re.VERBOSE)

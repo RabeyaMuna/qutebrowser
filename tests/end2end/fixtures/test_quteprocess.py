@@ -356,6 +356,8 @@ def test_set(quteproc, value):
     ('[0509/185222.442798:ERROR:ssl_client_socket_impl.cc(959)] handshake failed; returned -1, SSL error code 1, net_error -202', True),
     # Random ignored message
     ('[503633:503650:0509/185222.442798:ERROR:ssl_client_socket_impl.cc(959)] handshake failed; returned -1, SSL error code 1, net_error -202', True),
+    # Chromium 140+ uses filename.cc:line instead of filename.cc(line).
+    ('[503633:503650:0509/185222.442798:ERROR:ssl_client_socket_impl.cc:959] handshake failed; returned -1, SSL error code 1, net_error -202', True),
     # Not ignored
     ('[26598:26598:0605/191429.639416:WARNING:audio_manager.cc(317)] Test', False),
 ])
